@@ -22,7 +22,7 @@ Future Functionality
 
 ***
 
-To Do Geolocation
+To Do Geolocation [MASON]
 * Get content for Locations, Rooms
 * Objects - identify location
 * Rooms API
@@ -30,19 +30,19 @@ To Do Geolocation
 * Modify JS for geofencing
 * Services (bathrooms, water fountains, etc) - HELP icon?
 
-To Do Plant Finder
+To Do Plant Finder [MATT]
 * Plant Finder API
 * UI
 * Searching and Filtering
 
-To Do Shuttles
+To Do Shuttles [MASON]
 * iFrame in existing Shuttle trackers
 
 To Do Today at MV
 * UI
 * Details popups
 
-To Do Audio Tours
+To Do Audio Tours [MATT]
 * Build BigTree module
 * Create APIs
 * Associate content to location
