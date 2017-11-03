@@ -1,8 +1,8 @@
 Features:
 * Geofenced locations (i.e. Rooms, objects, etc)
-- Content for locations
-- Rooms API
-- Objects API?
+** Content for locations
+** Rooms API
+** Objects API?
 * Explore without location lookup
 * Plant Finder
 * Services
