@@ -43,6 +43,6 @@ To Do Today at MV
 * Details popups
 
 To Do Audio Tours [MATT]
-* Build BigTree module
+* ~~Build BigTree module~~
 * Create APIs
 * Associate content to location
