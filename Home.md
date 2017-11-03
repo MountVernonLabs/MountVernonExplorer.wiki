@@ -19,12 +19,8 @@ Future Functionality
 * Child version
 * Marketing triggers
 
-To Do List:
 
-* Identify needed content elements
-* Extend APIs
-* Author and extend existing BigTree CMS modules to support new efforts
-* Convert to PHP
+***
 
 To Do Geolocation
 * Get content for Locations, Rooms
