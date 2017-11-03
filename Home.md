@@ -1,8 +1,5 @@
 Features:
 * Geofenced locations (i.e. Rooms, objects, etc)
-+ Content for locations
-+ Rooms API
-+ Objects API?
 * Explore without location lookup
 * Plant Finder
 * Services
@@ -28,3 +25,28 @@ To Do List:
 * Extend APIs
 * Author and extend existing BigTree CMS modules to support new efforts
 * Convert to PHP
+
+To Do Geolocation
+* Get content for Locations, Rooms
+* Objects - identify location
+* Rooms API
+* Object API
+* Modify JS for geofencing
+* Services (bathrooms, water fountains, etc) - HELP icon?
+
+To Do Plant Finder
+* Plant Finder API
+* UI
+* Searching and Filtering
+
+To Do Shuttles
+* iFrame in existing Shuttle trackers
+
+To Do Today at MV
+* UI
+* Details popups
+
+To Do Audio Tours
+* Build BigTree module
+* Create APIs
+* Associate content to location
