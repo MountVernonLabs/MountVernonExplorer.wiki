@@ -31,7 +31,7 @@ To Do Geolocation [MASON]
 * Services (bathrooms, water fountains, etc) - HELP icon?
 
 To Do Plant Finder [MATT]
-* Plant Finder API
+* ~~Plant Finder API~~
 * UI
 * Searching and Filtering
 
