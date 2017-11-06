@@ -36,7 +36,7 @@ To Do Plant Finder [MATT]
 * Searching and Filtering
 
 To Do Shuttles [MASON]
-* iFrame in existing Shuttle trackers
+* ~~iFrame in existing Shuttle trackers~~
 
 To Do Today at MV
 * UI
