@@ -32,7 +32,7 @@ To Do Geolocation [MASON]
 
 To Do Plant Finder [MATT]
 * ~~Plant Finder API~~
-* UI
+* ~~UI~~
 * Searching and Filtering
 
 To Do Shuttles [MASON]
