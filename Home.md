@@ -25,7 +25,6 @@ Future Functionality
 To Do Geolocation [MASON]
 * Get content for Locations, Rooms
 * Objects - identify location
-* Rooms API
 * Object API
 * Modify JS for geofencing
 * Services (bathrooms, water fountains, etc) - HELP icon?
