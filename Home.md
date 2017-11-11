@@ -46,3 +46,9 @@ To Do Audio Tours [MATT]
 * ~~Build BigTree module~~
 * Create APIs
 * Associate content to location
+
+To Do Other Pages - no major programming
+* Where to eat
+* Directions
+* Social media
+* Contact Us
