@@ -29,6 +29,7 @@ To Do Geolocation [MASON]
 * Object API
 * Modify JS for geofencing
 * Services (bathrooms, water fountains, etc) - HELP icon?
+* Turn by Turn directions - https://mapzen.com/
 
 To Do Plant Finder [MATT]
 * ~~Plant Finder API~~
