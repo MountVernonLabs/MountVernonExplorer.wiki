@@ -27,7 +27,7 @@ To Do Geolocation [MASON]
 * ~~Filtering~~
 * Objects - identify location
 * Object API
-* Modify JS for geofencing
+* ~~Modify JS for geofencing~~
 * Services (bathrooms, water fountains, etc) - HELP icon?
 * Turn by Turn directions - https://mapzen.com/
 
