@@ -31,10 +31,10 @@ To Do Geolocation [MASON]
 * Services (bathrooms, water fountains, etc) - HELP icon?
 * Turn by Turn directions - https://mapzen.com/
 
-To Do Plant Finder [MATT]
+~~To Do Plant Finder [MATT]~~
 * ~~Plant Finder API~~
 * ~~UI~~
-* Searching and Filtering
+* ~~Searching and Filtering~~
 
 To Do Shuttles [MASON]
 * ~~iFrame in existing Shuttle trackers~~
