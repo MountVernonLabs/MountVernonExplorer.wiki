@@ -53,3 +53,6 @@ To Do Other Pages - no major programming
 * Directions
 * Social media
 * Contact Us
+
+To Do UI improvements
+* Smooth UI transitions - https://css-tricks.com/add-page-transitions-css-smoothstate-js/
