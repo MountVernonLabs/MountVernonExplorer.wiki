@@ -36,7 +36,7 @@ To Do Geolocation [MASON]
 * ~~UI~~
 * ~~Searching and Filtering~~
 
-To Do Shuttles [MASON]
+~~To Do Shuttles [MASON]~~
 * ~~iFrame in existing Shuttle trackers~~
 
 To Do Today at MV
