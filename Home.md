@@ -45,8 +45,9 @@ To Do Today at MV
 
 To Do Audio Tours [MATT]
 * ~~Build BigTree module~~
-* Create APIs
-* Associate content to location
+* ~~Create APIs~~
+* ~~Associate content to location~~
+* UI
 
 To Do Other Pages - no major programming
 * Where to eat
