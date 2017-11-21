@@ -25,11 +25,11 @@ Future Functionality
 To Do Geolocation [MASON]
 * Get content for Locations, Rooms
 * ~~Filtering~~
-* Objects - identify location
-* Object API
+* ~~Objects - identify location~~
+* ~~Object API~~
 * ~~Modify JS for geofencing~~
 * Services (bathrooms, water fountains, etc) - HELP icon?
-* Turn by Turn directions - https://mapzen.com/
+* ~~Turn by Turn directions - https://mapzen.com/~~
 
 ~~To Do Plant Finder [MATT]~~
 * ~~Plant Finder API~~
@@ -40,7 +40,7 @@ To Do Geolocation [MASON]
 * ~~iFrame in existing Shuttle trackers~~
 
 To Do Today at MV
-* UI
+* ~~UI~~
 * Details popups
 
 To Do Audio Tours [MATT]
