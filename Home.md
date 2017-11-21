@@ -47,7 +47,7 @@ To Do Audio Tours [MATT]
 * ~~Build BigTree module~~
 * ~~Create APIs~~
 * ~~Associate content to location~~
-* UI
+* ~~UI~~
 
 To Do Other Pages - no major programming
 * Where to eat
