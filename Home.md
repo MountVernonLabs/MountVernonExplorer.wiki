@@ -1,14 +1,7 @@
 Features:
-* Geofenced locations (i.e. Rooms, objects, etc)
 * Explore without location lookup
-* Plant Finder
-* Services
-* Mansion Rooms
-* Objects
 * Exhibits
-* Shuttles
 * Out of bounds display
-* Today at MV
 * Premium Tour Promotions
 * Audio Tours
 * Video Clips - Locations
@@ -42,12 +35,14 @@ To Do Geolocation [MASON]
 To Do Today at MV
 * ~~UI~~
 * Details popups
+* End of day detection
 
 To Do Audio Tours [MATT]
 * ~~Build BigTree module~~
 * ~~Create APIs~~
 * ~~Associate content to location~~
 * ~~UI~~
+* Convert to Switcher UI
 
 To Do Other Pages - no major programming
 * Where to eat
